@@ -23,9 +23,18 @@ torch::install_torch()
 
 ## Packages
 
-| package | source |
-|---|---|
-| [imm](https://github.com/ehanks/imm) | integrated movement models for telemetry and citizen-science data |
+| package | source | |
+|---|---|---|
+| [imm](https://github.com/ehanks/imm) | own repository | integrated movement models for telemetry and citizen-science data |
+| [ctmcmove](https://github.com/cran/ctmcmove) | CRAN mirror | continuous-time Markov chain movement models |
+| [rwc](https://github.com/cran/rwc) | CRAN mirror | random walks on landscape connectivity |
+
+`ctmcmove` and `rwc` are listed explicitly and point at the read-only CRAN
+mirrors, because that is the only git source for them. They have to be here:
+before this registry existed, R-universe built this universe automatically
+from the `cran-to-git` database, and a personal `packages.json` **replaces**
+that rather than adding to it. Leaving them out would have dropped two
+published packages from the universe.
 
 ## Adding another package
 

@@ -2,5 +2,13 @@
     {
         "package": "imm",
         "url": "https://github.com/ehanks/imm"
+    },
+    {
+        "package": "ctmcmove",
+        "url": "https://github.com/cran/ctmcmove"
+    },
+    {
+        "package": "rwc",
+        "url": "https://github.com/cran/rwc"
     }
 ]
